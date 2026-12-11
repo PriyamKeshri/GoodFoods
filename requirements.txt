@@ -1,4 +1,8 @@
 streamlit>=1.40
+altair>=5.0      # charts in app/pages (also pulled in by streamlit)
+pydeck>=0.9      # map view in app/pages
+pandas>=2.2
+numpy>=1.26
 mcp>=2.3
 httpx>=0.27
 pydantic>=2.7
